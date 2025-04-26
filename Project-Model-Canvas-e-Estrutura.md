@@ -46,12 +46,12 @@ python -m venv venv
 ```
 2. Ativação do ambiente virtual:
 
-. Linux/Mac:
+- Linux/Mac:
 
 ```bash
 source venv/bin/activate
 ```
-. Windows (Git Bash):
+- Windows (Git Bash):
 
 ```bash
 source venv/Scripts/activate
