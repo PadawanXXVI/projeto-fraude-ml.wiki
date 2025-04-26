@@ -65,7 +65,9 @@ pip install -r requirements.txt
 4. Criação dos arquivos iniciais:
 
 . README.md (documentação básica do projeto)
+
 . .gitignore (ignorar arquivos como venv/, data/, .ipynb_checkpoints/)
+
 . requirements.txt (lista de dependências)
 
 ---
@@ -87,16 +89,3 @@ pip install -r requirements.txt
 . O ambiente virtual venv/ também é ignorado para manter o repositório limpo e portátil.
 
 ---
-
-# ✅ Estrutura da Página "**Project Model Canvas e Estrutura do Repositório**"
-
-| Seção | Conteúdo |
-|-------|----------|
-| Project Model Canvas | Explica o PMC e a função no projeto |
-| Estrutura de Pastas | Descreve as principais pastas e a organização |
-| Configuração Inicial | Comandos para criar ambiente, instalar libs, etc. |
-| Configurações de Git e GitHub | Explica o fluxo de trabalho padrão |
-| Observações | Detalhes importantes de boas práticas |
-
----
-
