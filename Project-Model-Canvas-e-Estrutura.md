@@ -64,11 +64,9 @@ pip install -r requirements.txt
 
 4. Criação dos arquivos iniciais:
 
-. README.md (documentação básica do projeto)
-
-. .gitignore (ignorar arquivos como venv/, data/, .ipynb_checkpoints/)
-
-. requirements.txt (lista de dependências)
+- README.md (documentação básica do projeto)
+- .gitignore (ignorar arquivos como venv/, data/, .ipynb_checkpoints/)
+- requirements.txt (lista de dependências)
 
 ---
 
