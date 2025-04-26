@@ -1,5 +1,3 @@
-# 📈 Sobre o Dataset
-
 O conjunto de dados utilizado neste projeto contém transações realizadas por cartões de crédito na Europa durante setembro de 2013.
 
 - 284.807 transações no total
