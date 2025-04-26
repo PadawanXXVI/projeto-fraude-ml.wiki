@@ -72,18 +72,18 @@ pip install -r requirements.txt
 
 ## 📦 Principais Configurações do Repositório
 
-. Controle de versionamento via Git e hospedagem no GitHub.
-. Branch principal main destinada apenas para versões estáveis.
-. Branch dev utilizada como base para desenvolvimento contínuo.
-. Gestão de tarefas via GitHub Projects (Kanban) e Issues.
-. Planejamento de entregas vinculado a Milestones no GitHub.
+- Controle de versionamento via Git e hospedagem no GitHub.
+- Branch principal main destinada apenas para versões estáveis.
+- Branch dev utilizada como base para desenvolvimento contínuo.
+- Gestão de tarefas via GitHub Projects (Kanban) e Issues.
+- Planejamento de entregas vinculado a Milestones no GitHub.
 
 ---
 
 ## 📋 Observações
 📋 Observações
 
-. A pasta data/ foi incluída no .gitignore para evitar o versionamento de dados sensíveis ou de grande porte.
-. O ambiente virtual venv/ também é ignorado para manter o repositório limpo e portátil.
+- A pasta data/ foi incluída no .gitignore para evitar o versionamento de dados sensíveis ou de grande porte.
+- O ambiente virtual venv/ também é ignorado para manter o repositório limpo e portátil.
 
 ---
